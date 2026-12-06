@@ -20,12 +20,17 @@
 
 <p align="center">
   <a href="https://wapliss.com/">Website</a> ·
-  <a href="https://wapliss.com/integrations#gemini">Gemini guide</a> ·
-  <a href="https://wapliss.com/integraciones#gemini">Guía en español</a> ·
+  <a href="https://wapliss.com/en/gemini">Gemini guide</a> ·
+  <a href="https://wapliss.com/gemini">Guía en español</a> ·
   <a href="#example-prompts">Examples</a> ·
   <a href="#faq">FAQ</a> ·
   <a href="#wapliss-plugins">Other assistants</a>
 </p>
+
+
+<!-- SEO-2 guide -->
+> **📘 Step-by-step guide:** [WhatsApp + Gemini (English)](https://wapliss.com/en/gemini?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [Guía paso a paso en español](https://wapliss.com/gemini?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini)  
+> **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [Precios](https://wapliss.com/precios?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [Seguridad](https://wapliss.com/seguridad?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini)
 
 ---
 
@@ -202,16 +207,16 @@ names or schemas inside `/mcp/v1`.
 Wapliss works the same way in every assistant: one account, one linked phone,
 the same 16 tools.
 
-| Assistant | Where it works | Format | Get it |
-| --- | --- | --- | --- |
-| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/proteuscrypto/wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) |
-| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/proteuscrypto/wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt) |
-| **Gemini** | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | this repository |
-| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) |
-| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) |
-| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) |
-| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/proteuscrypto/wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) |
-| Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/integrations#mcp](https://wapliss.com/integrations#mcp) |
+| Assistant | Where it works | Format | Get it | Guide |
+| --- | --- | --- | --- | --- |
+| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/proteuscrypto/wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) | [EN](https://wapliss.com/en/claude) · [ES](https://wapliss.com/claude) |
+| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/proteuscrypto/wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt) | [EN](https://wapliss.com/en/chatgpt) · [ES](https://wapliss.com/chatgpt) |
+| **Gemini** | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | this repository | [EN](https://wapliss.com/en/gemini) · [ES](https://wapliss.com/gemini) |
+| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) | [EN](https://wapliss.com/en/deepseek) · [ES](https://wapliss.com/deepseek) |
+| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) | [EN](https://wapliss.com/en/copilot) · [ES](https://wapliss.com/copilot) |
+| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) | [EN](https://wapliss.com/en/grok) · [ES](https://wapliss.com/grok) |
+| Microsoft 365 Copilot | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | [github.com/proteuscrypto/wapliss-for-m365-copilot](https://github.com/proteuscrypto/wapliss-for-m365-copilot) | [EN](https://wapliss.com/en/whatsapp-mcp) · [ES](https://wapliss.com/whatsapp-mcp) |
+| Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [EN](https://wapliss.com/en/whatsapp-mcp) · [ES](https://wapliss.com/whatsapp-mcp) |
 
 ## Credits and support
 
@@ -220,8 +225,8 @@ the same 16 tools.
   [Wapliss](https://wapliss.com/). NetDigitalTech builds web, mobile and AI
   applications. Albuquerque, New Mexico, USA · commerce@netdigitaltech.com
 - Support: [open an issue](https://github.com/proteuscrypto/wapliss-for-gemini/issues) in this repository.
-- Integration guides: [English](https://wapliss.com/integrations#gemini) ·
-  [Español](https://wapliss.com/integraciones#gemini)
+- Integration guides: [English](https://wapliss.com/en/gemini) ·
+  [Español](https://wapliss.com/gemini)
 
 ## Español
 
@@ -238,7 +243,10 @@ Ejemplos: *"Muéstrame mis últimos mensajes de WhatsApp"*, *"Resume lo que se
 habló hoy en el grupo de la familia"*, *"Envía 'Llego en 10 minutos' a
 +54 9 11 5555 0100"*. Creado y mantenido por **[NetDigitalTech LLC](https://netdigitaltech.com/)**,
 la empresa creadora y dueña de [Wapliss](https://wapliss.com/). Guía completa:
-[wapliss.com/integraciones#gemini](https://wapliss.com/integraciones#gemini).
+[wapliss.com/gemini](https://wapliss.com/gemini).
+
+<!-- SEO-2 es -->
+Más información: [guía paso a paso](https://wapliss.com/gemini?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [precios y plan gratis](https://wapliss.com/precios?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [seguridad y privacidad](https://wapliss.com/seguridad?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) · [otros asistentes](https://wapliss.com/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini).
 
 ## Trademarks and license
 
