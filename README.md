@@ -33,6 +33,12 @@
 
 ---
 
+## Wapliss for Gemini | Wapliss para Gemini
+
+**English:** Connect your own WhatsApp to Gemini, Gemini CLI or Antigravity through the Wapliss MCP server. Read and summarize chats, and send messages or supported media with your confirmation. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) and follow the [Gemini setup guide](https://wapliss.com/en/gemini).
+
+**Español:** Conecta tu propio WhatsApp con Gemini, Gemini CLI o Antigravity usando el servidor MCP de Wapliss. Consulta y resume chats, y envía mensajes o archivos compatibles con tu confirmación. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-gemini) y consulta la [guía de configuración para Gemini](https://wapliss.com/en/gemini).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You
